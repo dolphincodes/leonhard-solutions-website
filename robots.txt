@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /leonhard-solutions-website/tests/
+Disallow: /leonhard-solutions-website/tools/
+
+Sitemap: https://dolphincodes.github.io/leonhard-solutions-website/sitemap.xml
